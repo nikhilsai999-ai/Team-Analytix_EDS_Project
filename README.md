@@ -12,11 +12,13 @@ This project uses the 2021 Behavioral Risk Factor Surveillance System (BRFSS) da
 
 The project applies three machine learning algorithms:
 
-1. Multinomial Logistic Regression
-2. Decision Tree
-3. Random Forest
+1.Majority-Class Baseline
+2. Multinomial Logistic Regression
+3. Decision Tree
+4. Random Forest
+5. Tuned Random Forest
 
-A majority-class baseline is also used to compare the performance of the trained models. The models are evaluated using Accuracy, Macro Precision, Macro Recall, and Macro F1-score.
+A majority-class baseline is  used to compare the performance of the trained models. The models are evaluated using Accuracy, Macro Precision, Macro Recall, and Macro F1-score.
 
 **Objective:** To investigate how statistical learning techniques can classify diabetes status using health, lifestyle, and demographic survey information.
 
@@ -25,10 +27,10 @@ This project is intended for educational and analytical purposes and is not a me
 ## 2. Repository Contents
 
 - `Data Preprocessing.ipynb` – Data loading, cleaning, feature selection, preprocessing, and class balancing.
-- `Regression_Decision_Trees_Random_Forests.ipynb` – Model development, hyperparameter tuning, predictions, and evaluation.
 - `SMOTE.ipynb` – Class imbalance handling using SMOTENC and RandomUnderSampler.
+- `Regression_Decision_Trees_Random_Forests.ipynb` – Model development, hyperparameter tuning, predictions, and evaluation.
 - `EDS_Project Report/` – Project report.
-- `results/` – Model evaluation graphs, confusion matrices, and feature-importance visualizations are in the report.
+Model evaluation graphs, confusion matrices, and feature-importance visualizations are in the report.
 - 
 
 ## 3. Dataset
@@ -45,11 +47,6 @@ The project uses the **2021 Behavioral Risk Factor Surveillance System (BRFSS)**
 
 The original dataset was downloaded in XPT format and converted into CSV format using Python. Data cleaning, feature selection, and class balancing were performed before model development.
 
-diabetes_clean.csv
-test.csv
-train.csv
-LLCP2021.XPT
-BRFSS2021.csv
 
 **Official dataset source:**
 
@@ -133,7 +130,7 @@ The notebooks can also be opened directly in Google Colab.
 
 ## 9. Project Demonstration Video
 
-**Demonstration Video:** [Insert publicly accessible video link here]
+**Demonstration Video:** :- https://drive.google.com/file/d/1qkgRg6hlqnDmtoP-ZXN2Uu2kwDz-UjTM/view?usp=sharing
 
 The video demonstrates the problem statement, dataset, preprocessing pipeline, classification models, evaluation results, and key findings.
 
@@ -153,4 +150,4 @@ The video demonstrates the problem statement, dataset, preprocessing pipeline, c
 
 ## 12. Final Project Report
 
-The complete project report, including methodology, experiments, results, analysis, and references, is available in the repository under the `report/` folder.
+The complete project report, including methodology, experiments, results, analysis, and references, is available in the repository under the EDS_Project Report folder.
