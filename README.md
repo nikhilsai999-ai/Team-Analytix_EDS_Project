@@ -2,7 +2,14 @@
 
 # Diabetes Prediction Using Statistical Learning Techniques
 
-## 1. Project Overview
+
+## 1. Project Demonstration Video
+
+**Demonstration Video:** :- https://drive.google.com/file/d/1qkgRg6hlqnDmtoP-ZXN2Uu2kwDz-UjTM/view?usp=sharing
+
+The video demonstrates the problem statement, dataset, preprocessing pipeline, classification models, evaluation results, and key findings. File is too large so not able to upload in the repository.
+
+## 2. Project Overview
 
 This project uses the 2021 Behavioral Risk Factor Surveillance System (BRFSS) dataset from the Centers for Disease Control and Prevention (CDC) to classify individuals into three categories:
 
@@ -24,7 +31,7 @@ A majority-class baseline is  used to compare the performance of the trained mod
 
 This project is intended for educational and analytical purposes and is not a medical diagnostic tool.
 
-## 2. Repository Contents
+## 3. Repository Contents
 
 - `Data Preprocessing.ipynb` – Data loading, cleaning, feature selection, preprocessing, and class balancing.
 - `SMOTE.ipynb` – Class imbalance handling using SMOTENC and RandomUnderSampler.
@@ -33,7 +40,7 @@ This project is intended for educational and analytical purposes and is not a me
 Model evaluation graphs, confusion matrices, and feature-importance visualizations are in the report.
 - 
 
-## 3. Dataset
+## 4. Dataset
 
 The project uses the **2021 Behavioral Risk Factor Surveillance System (BRFSS)** dataset collected by the CDC.
 
@@ -54,7 +61,7 @@ https://www.cdc.gov/brfss/annual_data/annual_2021.html
 
 The raw dataset is not included in this repository because of its large file size. Please download the 2021 dataset from the official CDC source and follow the preprocessing notebook.
 
-## 4. Data Preprocessing
+## 5. Data Preprocessing
 
 The following steps were performed:
 
@@ -66,7 +73,7 @@ The following steps were performed:
 6. Applied SMOTENC to address minority-class imbalance in the training data.
 7. Applied RandomUnderSampler to reduce the majority class.
 
-## 5. Models Implemented
+## 6. Models Implemented
 
 - **Majority-Class Baseline:** Predicts the most frequent class and provides a reference for comparison.
 - **Multinomial Logistic Regression:** Performs classification across the three diabetes categories.
@@ -74,7 +81,7 @@ The following steps were performed:
 - **Random Forest:** Combines multiple decision trees to improve classification performance.
 - **Tuned Random Forest:** Uses GridSearchCV with five-fold cross-validation to explore model hyperparameters.
 
-## 6. Results and Performance Comparison
+## 7. Results and Performance Comparison
 
 The models were evaluated on the same test dataset containing 27,935 observations.
 
@@ -96,7 +103,7 @@ The models were evaluated on the same test dataset containing 27,935 observation
 
 Confusion matrices and feature-importance graphs are included in the project results and final report.
 
-## 7. Libraries and Dependencies
+## 8. Libraries and Dependencies
 
 The project uses Python and the following libraries:
 
@@ -108,7 +115,7 @@ The project uses Python and the following libraries:
 - Seaborn
 - Xport
 
-## 8. How to Run the Project
+## 9. How to Run the Project
 
 The notebooks contain the complete implementation and previously executed outputs.
 
@@ -127,12 +134,6 @@ pip install pandas numpy scikit-learn imbalanced-learn matplotlib seaborn xport
 ```
 
 The notebooks can also be opened directly in Google Colab.
-
-## 9. Project Demonstration Video
-
-**Demonstration Video:** :- https://drive.google.com/file/d/1qkgRg6hlqnDmtoP-ZXN2Uu2kwDz-UjTM/view?usp=sharing
-
-The video demonstrates the problem statement, dataset, preprocessing pipeline, classification models, evaluation results, and key findings.
 
 ## 10. Limitations
 
